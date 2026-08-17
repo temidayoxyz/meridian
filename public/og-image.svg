@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#101A24"/>
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#16222E" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <rect x="50" y="50" width="1100" height="530" fill="none" stroke="#2A3946" stroke-width="1.5"/>
+  <line x1="50" y1="110" x2="1150" y2="110" stroke="#2A3946" stroke-width="1"/>
+
+  <text x="80" y="90" font-family="'Courier New', monospace" font-size="15" fill="#C9A25A" letter-spacing="5">INDEPENDENT WATCHMAKING — LA CHAUX-DE-FONDS</text>
+  <text x="1120" y="90" text-anchor="end" font-family="'Courier New', monospace" font-size="13" fill="#848B93" letter-spacing="2">EST. 1968</text>
+
+  <!-- Watch dial mark -->
+  <circle cx="170" cy="330" r="70" fill="none" stroke="#C9A25A" stroke-width="2.5"/>
+  <line x1="170" y1="330" x2="170" y2="278" stroke="#E8E3D8" stroke-width="3" stroke-linecap="round"/>
+  <line x1="170" y1="330" x2="210" y2="316" stroke="#E8E3D8" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="170" cy="330" r="6" fill="#C9A25A"/>
+
+  <text x="300" y="360" font-family="Georgia, serif" font-size="100" fill="#E8E3D8">Meridian</text>
+  <text x="305" y="410" font-family="'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#C9A25A" letter-spacing="8">TIME, BUILT BY HAND</text>
+
+  <text x="80" y="490" font-family="'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#9AA4AE">Mechanical watches made in small series, movements designed in-house.</text>
+  <text x="80" y="530" font-family="'Courier New', monospace" font-size="14" fill="#6E7A86" letter-spacing="2">CALIBRE M-31 · 142 COMPONENTS · 72H POWER RESERVE</text>
+</svg>
