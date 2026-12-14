@@ -72,10 +72,9 @@ ul { list-style: none; }
 }
 
 .kicker {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--gold);
   margin-bottom: 1rem;
 }
@@ -162,7 +161,6 @@ ul { list-style: none; }
   font-size: 0.78rem;
   font-weight: 500;
   letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: #9AA4AE;
   transition: color 0.2s var(--ease);
   position: relative;
@@ -292,7 +290,7 @@ ul { list-style: none; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(to top, rgba(11, 18, 25, 0.95) 0%, rgba(11, 18, 25, 0.4) 55%, rgba(11, 18, 25, 0.5) 100%);
+  background: rgba(11,18,25,0.78);
 }
 
 .hero-copy {
@@ -311,9 +309,7 @@ ul { list-style: none; }
 }
 
 .hero-copy h1 em {
-  font-style: italic;
-  color: var(--gold);
-}
+  font-style: italic; font-family: var(--serif); }
 
 .hero-copy .lede {
   color: #B9C0C7;
@@ -335,9 +331,8 @@ ul { list-style: none; }
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.1em;
-  text-transform: uppercase;
   padding: 0.9rem 1.9rem;
-  transition: all 0.2s var(--ease);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn-solid {
@@ -364,7 +359,7 @@ ul { list-style: none; }
 /* ── Sections ── */
 
 .section { padding: clamp(4rem, 8vw, 7rem) 0; }
-.section-dark { background: var(--navy-deep); border-top: 1px solid var(--rule-dark); border-bottom: 1px solid var(--rule-dark); }
+.section-dark { background: var(--navy-deep); }
 
 .section-head { margin-bottom: clamp(2.5rem, 5vw, 4rem); max-width: 640px; }
 
@@ -392,7 +387,6 @@ ul { list-style: none; }
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--gold);
   border-bottom: 1px solid var(--gold);
   padding-bottom: 2px;
@@ -478,10 +472,9 @@ ul { list-style: none; }
   background: rgba(11, 18, 25, 0.85);
   color: var(--gold);
   font-family: var(--sans);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   padding: 0.5rem 0.9rem;
 }
 
@@ -508,10 +501,9 @@ ul { list-style: none; }
 }
 
 .spec-list dt {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: #6E7A86;
 }
 
@@ -553,7 +545,7 @@ ul { list-style: none; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.5s var(--ease);
+  transition: transform 300ms var(--ease);
 }
 
 .watch-card:hover .watch-img img { transform: scale(1.05); }
@@ -564,7 +556,7 @@ ul { list-style: none; }
   left: 0.9rem;
   background: var(--navy);
   color: var(--gold);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.12em;
   padding: 0.35rem 0.7rem;
@@ -621,7 +613,7 @@ ul { list-style: none; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(to right, rgba(11, 18, 25, 0.92) 0%, rgba(11, 18, 25, 0.55) 60%, rgba(11, 18, 25, 0.3) 100%);
+  background: rgba(11,18,25,0.78);
 }
 
 .band-copy {
@@ -675,7 +667,7 @@ ul { list-style: none; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.5s var(--ease);
+  transition: transform 300ms var(--ease);
 }
 
 .journal-card:hover .journal-img img { transform: scale(1.05); }
@@ -683,10 +675,9 @@ ul { list-style: none; }
 .journal-body { padding: 1.4rem; }
 
 .journal-date {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--ink-mute);
   margin-bottom: 0.6rem;
 }
@@ -797,10 +788,9 @@ ul { list-style: none; }
 }
 
 .footer-col h4 {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: #6E7A86;
   margin-bottom: 1.1rem;
 }
@@ -858,7 +848,7 @@ ul { list-style: none; }
 .rv {
   opacity: 0;
   transform: translateY(16px);
-  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
+  transition: opacity 300ms var(--ease), transform 300ms var(--ease);
 }
 
 .rv.in { opacity: 1; transform: none; }
@@ -871,7 +861,6 @@ ul { list-style: none; }
 
 .page-hero {
   padding: calc(68px + clamp(3rem, 6vw, 5rem)) 0 clamp(2rem, 4vw, 3rem);
-  border-bottom: 1px solid var(--rule-dark);
 }
 
 .page-hero h1 {
@@ -923,10 +912,9 @@ ul { list-style: none; }
 }
 
 .watch-page-info .ref {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: var(--gold);
   margin-bottom: 0.9rem;
 }
@@ -959,9 +947,8 @@ ul { list-style: none; }
 }
 
 .watch-specs span {
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: #6E7A86;
 }
 
@@ -1024,7 +1011,6 @@ ul { list-style: none; }
 .person .role {
   font-size: 0.75rem;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: #6E7A86;
 }
 
@@ -1063,16 +1049,15 @@ ul { list-style: none; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.5s var(--ease);
+  transition: transform 300ms var(--ease);
 }
 
 .entry-row:hover .entry-thumb img { transform: scale(1.05); }
 
 .entry-main .entry-date {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: #6E7A86;
   margin-bottom: 0.4rem;
 }
@@ -1127,10 +1112,9 @@ ul { list-style: none; }
 }
 
 .contact-info dt {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: #6E7A86;
 }
 
@@ -1151,10 +1135,9 @@ ul { list-style: none; }
 
 .contact-form label {
   display: block;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: #6E7A86;
   margin-bottom: 0.45rem;
 }
@@ -1174,7 +1157,7 @@ ul { list-style: none; }
 .contact-form input:focus,
 .contact-form textarea:focus,
 .contact-form select:focus {
-  outline: none;
+  outline: 2px solid var(--accent, currentColor); outline-offset: 2px;
   border-color: var(--gold);
 }
 

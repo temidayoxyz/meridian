@@ -92,7 +92,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Meridian SA · La Chaux-de-Fonds</span>
+      <span class="footer-copy">© 2026 Meridian SA, La Chaux-de-Fonds</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/meridian" target="_blank" rel="noopener noreferrer" aria-label="Meridian on GitHub">
         ${GH_ICON} temidayoxyz/meridian
       </a>
