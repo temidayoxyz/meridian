@@ -7,7 +7,7 @@
   --surface: #F1EDE4;
   --ink: #1C232B;
   --ink-soft: #4A525C;
-  --ink-mute: #848B93;
+  --ink-mute: #5C6167;
   --gold: #C9A25A;
   --gold-hover: #D9B878;
   --rule: #CFC8BA;
@@ -369,7 +369,7 @@ ul { list-style: none; }
   font-size: clamp(1.9rem, 4vw, 2.9rem);
   line-height: 1.15;
   margin-bottom: 1rem;
-  color: var(--ink);
+  color: var(--paper);
 }
 
 .section-dark .section-head h2 { color: var(--paper); }
@@ -504,7 +504,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: #6E7A86;
+  color: #82909E;
 }
 
 .spec-list dd {
@@ -781,7 +781,7 @@ ul { list-style: none; }
 
 .footer-desc {
   font-size: 0.85rem;
-  color: #6E7A86;
+  color: #82909E;
   line-height: 1.6;
   margin: 0.8rem 0 0;
   max-width: 30ch;
@@ -791,7 +791,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  color: #6E7A86;
+  color: #82909E;
   margin-bottom: 1.1rem;
 }
 
@@ -828,7 +828,7 @@ ul { list-style: none; }
 
 .footer-copy {
   font-size: 0.75rem;
-  color: #5A6570;
+  color: #82909E;
 }
 
 .gh-link {
@@ -836,7 +836,7 @@ ul { list-style: none; }
   align-items: center;
   gap: 0.4rem;
   font-size: 0.75rem;
-  color: #6E7A86;
+  color: #82909E;
   transition: color 0.2s;
 }
 
@@ -949,7 +949,7 @@ ul { list-style: none; }
 .watch-specs span {
   font-size: 0.75rem;
   letter-spacing: 0.1em;
-  color: #6E7A86;
+  color: #82909E;
 }
 
 .watch-specs strong {
@@ -1011,7 +1011,7 @@ ul { list-style: none; }
 .person .role {
   font-size: 0.75rem;
   letter-spacing: 0.12em;
-  color: #6E7A86;
+  color: #82909E;
 }
 
 .person .since {
@@ -1058,7 +1058,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: #6E7A86;
+  color: #82909E;
   margin-bottom: 0.4rem;
 }
 
@@ -1115,7 +1115,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: #6E7A86;
+  color: #82909E;
 }
 
 .contact-info dd {
@@ -1138,7 +1138,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: #6E7A86;
+  color: #82909E;
   margin-bottom: 0.45rem;
 }
 
@@ -1163,4 +1163,4 @@ ul { list-style: none; }
 
 .contact-form textarea { min-height: 130px; resize: vertical; }
 
-.form-note { font-size: 0.78rem; color: #6E7A86; }
+.form-note { font-size: 0.78rem; color: #82909E; }
